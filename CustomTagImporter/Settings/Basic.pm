@@ -32,11 +32,11 @@ sub page {
 }
 
 sub currentPage {
-	return Slim::Utils::Strings::string('PLUGIN_CUSTOMTAGIMPORTER_CUSTOMTAGS');
+	return 'PLUGIN_CUSTOMTAGIMPORTER_CUSTOMTAGS';
 }
 
 sub pages {
-	return [{ 'name' => Slim::Utils::Strings::string('PLUGIN_CUSTOMTAGIMPORTER_CUSTOMTAGS'), 'page' => page() }];
+	return [{ 'name' => 'PLUGIN_CUSTOMTAGIMPORTER_CUSTOMTAGS', 'page' => page() }];
 }
 
 sub prefs {

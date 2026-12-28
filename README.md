@@ -1,6 +1,6 @@
 Custom Tag Importer
 ====
-![Min. LMS Version](https://raw.githubusercontent.com/AF-1/sobras/main/badges/CustomTagImporter/min-lms.svg)<br>
+<picture><img src="https://raw.githubusercontent.com/AF-1/sobras/main/badges/CustomTagImporter/min-lms.svg" alt="Min. LMS Version"></picture><br>
 
 <img src="screenshots/cti_icon.png" align="right" width="70px">**Custom Tag Importer** scans track information from custom tags in your music files. That includes rating tags because a rating tag is basically just a custom tag for ratings.
 <br clear="right"><br>
